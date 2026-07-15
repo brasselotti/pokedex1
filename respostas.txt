@@ -1,0 +1,8 @@
+Respostas - Desafio da Pokédex Incompleta
+=============================================
+
+1. Pokémon com maior soma total de stats: Mewtwo (soma = 680)
+2. Tipo com maior média de Attack: dragon (média = 133.00)
+3. Quantidade de Pokémon do tipo Water: 5
+4. Top 5 mais rápidos (Speed): Mewtwo (130), Greninja (122), Alakazam (120), Raichu (110), Gengar (110)
+5. Time dos sonhos (6 maiores somas de stats): Mewtwo (680), Dragonite (600), Tyranitar (600), Salamence (600), Metagross (600), Garchomp (600)
